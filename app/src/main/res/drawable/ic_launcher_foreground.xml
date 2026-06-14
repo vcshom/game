@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Wise Owl Head Silhouette -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M30,50 C30,30 78,30 78,50 C78,70 30,70 30,50 Z" />
+
+    <!-- Cute Ears -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M30,40 L40,25 L45,40 ZM78,40 L68,25 L63,40 Z" />
+
+    <!-- Large Cute Eyes -->
+    <group>
+        <!-- Left eye white -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M38,48 A8,8 0 1,1 38,47" />
+        <!-- Right eye white -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M70,48 A8,8 0 1,1 70,47" />
+            
+        <!-- Pupils -->
+        <path
+            android:fillColor="#0D47A1"
+            android:pathData="M38,48 A4,4 0 1,1 38,47" />
+        <path
+            android:fillColor="#0D47A1"
+            android:pathData="M70,48 A4,4 0 1,1 70,47" />
+    </group>
+
+    <!-- Beak -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M54,50 L50,58 L58,58 Z" />
+
+    <!-- Cute graduation cap/crown representing Maestro Owl (استاد جغد دانا) -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M44,25 L54,15 L64,25 L54,30 Z" />
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M42,27 L42,32 A12,12 0 0,0 66,32 L66,27 Z" />
+</vector>

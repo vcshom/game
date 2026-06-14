@@ -1,0 +1,6 @@
+{
+  "name": "Alphabet City - شهر الفبا",
+  "description": "The best Persian alphabet learning game for children aged 3 to 8 with adventures and AI owl استاد جغد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
